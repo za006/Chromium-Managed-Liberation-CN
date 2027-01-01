@@ -47,3 +47,9 @@ OneKey-Unlock-Browser-Managed-CN ai编写的专项整治 Chrome / Edge 等谷歌
 
 ```powershell
 "原始键值名" = @{ Name = "大白话中文名称"; Risk = "常见优化项 (分类)"; RecType = "Delete"; RecDesc = "推荐操作说明" }
+
+
+## 致谢与声明
+
+* **底层全量重置引擎致谢**：本工具集成的同级目录全清脚本 `delete_chrome_policies.bat` 源自浏览器认证架构工程师 Stefan Van Damme 的开源项目 [delete-chrome-policies](https://github.com "stefanvd delete-chrome-policies github")（在微软官方社区讨论中常被推荐用于彻底清除 Chrome 异常托管策略）。
+* **安全与隐私声明**：本工具基于 Windows 原生组件构建，仅在本地对当前用户的浏览器组策略注册表进行可视化读取、自动 `.reg` 备份与合规还原，无任何后台服务驻留或联网上传行为。
