@@ -47,7 +47,7 @@ OneKey-Unlock-Browser-Managed-CN ai编写的专项整治 Chrome / Edge 等谷歌
 
 ```powershell
 "原始键值名" = @{ Name = "大白话中文名称"; Risk = "常见优化项 (分类)"; RecType = "Delete"; RecDesc = "推荐操作说明" }
-
+```
 
 ## 致谢与声明
 
